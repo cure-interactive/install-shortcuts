@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "description": "Windows helper for creating Start Menu shortcuts for Cure Interactive utility scripts.",
+  "icon": "icon.png"
+}
